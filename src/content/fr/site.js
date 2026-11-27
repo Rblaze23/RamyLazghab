@@ -7,7 +7,7 @@ const siteFr = {
   role: 'Ingénieur IA & Machine Learning',
   headline: 'Je construis des systèmes LLM et d’IA agentique prêts pour la production, qui transforment des données éparses en décisions.',
   headlineAccent: 'qui transforment des données éparses en décisions.',
-  tagline: 'Actuellement, je développe des systèmes de veille réglementaire, de surveillance et de prévision pour plusieurs industries.',
+  tagline: 'J’ai conçu et mis en production des systèmes de veille réglementaire, de surveillance et de prévision pour plusieurs industries.',
   location: 'Basé à Paris, France. Ouvert à la mobilité.',
   email: 'ramy.lazghab@dauphine.eu',
 
@@ -21,8 +21,8 @@ const siteFr = {
 
   about: [
     'Je suis ingénieur IA & Machine Learning, spécialisé dans les systèmes de production fondés sur les LLM, l’IA agentique et le RAG. Je conçois des plateformes de bout en bout qui associent intelligence documentaire, prévision et orchestration multi-agents pour répondre à de vrais besoins métier.',
-    'Je développe actuellement des systèmes de veille réglementaire, de surveillance et de prévision au service de plusieurs industries. Le travail couvre la recherche documentaire sur de larges corpus, des agents autonomes qui collectent des signaux en continu, et des modèles de machine learning dont les résultats doivent rester compréhensibles par des spécialistes qui ne sont pas data scientists.',
-    'Master Intelligence Artificielle & Science des Données, Université Paris Dauphine-PSL (2024 à 2026). Licence en Génie Informatique (IoT), Faculté des Sciences de Tunis.',
+    'J’ai récemment conçu des systèmes de veille réglementaire, de surveillance et de prévision au service de plusieurs industries. Le travail couvrait la recherche documentaire sur de larges corpus, des agents autonomes collectant des signaux en continu, et des modèles de machine learning dont les résultats doivent rester compréhensibles par des spécialistes qui ne sont pas data scientists.',
+    'Master Intelligence Artificielle & Science des Données, Université Paris Dauphine-PSL (2024 à 2026, diplômé en novembre 2026). Licence en Génie Informatique (IoT), Faculté des Sciences de Tunis.',
   ],
 
   languages: 'Anglais : courant · Français : courant',
@@ -31,12 +31,12 @@ const siteFr = {
     {
       group: 'IA générative & LLM',
       items: ['LLMs', 'RAG', 'IA agentique', 'Systèmes multi-agents', 'LangChain', 'LangGraph',
-              'MCP', 'LangSmith', 'Anthropic API', 'OpenAI API', 'Évaluation LLM-as-a-Judge'],
+              'MCP', 'LangSmith', 'Anthropic API', 'OpenAI API', 'Prompt Engineering', 'Évaluation LLM-as-a-Judge'],
     },
     {
       group: 'Machine Learning',
       items: ['Régression logistique', 'Random Forest', 'Arbres de décision', 'SVM',
-              'XGBoost', 'LightGBM', 'Feature Engineering', 'ACP', 'SHAP', 'scikit-learn'],
+              'XGBoost', 'LightGBM', 'NLP', 'Feature Engineering', 'ACP', 'SHAP', 'scikit-learn'],
     },
     {
       group: 'Deep Learning & apprentissage par renforcement',
@@ -45,12 +45,12 @@ const siteFr = {
     },
     {
       group: 'MLOps & outils',
-      items: ['Docker', 'Git', 'MLflow', 'Langfuse', 'Streamlit', 'API REST', 'Next.js', 'Prisma'],
+      items: ['FastAPI', 'API REST', 'Docker', 'Git', 'CI/CD', 'MLflow', 'Langfuse', 'Streamlit', 'Next.js', 'Prisma'],
     },
     {
       group: 'Cloud & données',
       items: ['Vertex AI (GCP)', 'BigQuery ML', 'Cloud Run', 'Spark',
-              'PostgreSQL', 'Neo4j', 'FAISS', 'Qdrant'],
+              'PostgreSQL', 'Neo4j', 'FAISS', 'Qdrant', 'Pandas', 'NumPy'],
     },
     {
       group: 'Programmation',
@@ -61,10 +61,10 @@ const siteFr = {
   // Faits compacts pour la colonne de droite. Tout y est déjà dit ailleurs sur
   // la page ; cela garde l’essentiel à l’écran pendant la lecture.
   glance: [
-    { label: 'Formation',    value: 'Master Intelligence Artificielle & Science des Données, Paris Dauphine-PSL (2024 à 2026)' },
+    { label: 'Formation',    value: 'Master Intelligence Artificielle & Science des Données, Paris Dauphine-PSL (diplômé nov. 2026)' },
     { label: 'Basé à',       value: 'Paris, France. Ouvert à la mobilité.' },
     { label: 'Langues',      value: 'Anglais courant · Français courant' },
-    { label: 'En ce moment', value: 'Veille réglementaire, surveillance et prévision pour plusieurs industries' },
+    { label: 'En ce moment', value: 'Ouvert aux postes d’ingénieur IA & ML à Paris ou en mobilité' },
   ],
 
   certifications: [

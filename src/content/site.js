@@ -3,7 +3,7 @@ const site = {
   role: 'AI & Machine Learning Engineer',
   headline: 'I build production-grade LLM and agentic AI systems that turn scattered data into decisions.',
   headlineAccent: 'that turn scattered data into decisions.',
-  tagline: 'Currently building regulatory intelligence, monitoring and forecasting systems across multiple industries.',
+  tagline: 'Built production regulatory intelligence, monitoring and forecasting systems across multiple industries.',
   location: 'Based in Paris, France. Open to relocation.',
   email: 'ramy.lazghab@dauphine.eu',
 
@@ -19,8 +19,8 @@ const site = {
 
   about: [
     'I’m an AI & Machine Learning Engineer specialising in production systems built on LLMs, agentic AI and RAG. I design end-to-end platforms that combine document intelligence, forecasting and multi-agent orchestration for real business problems.',
-    'I’m currently building regulatory intelligence, monitoring and forecasting systems that serve several industries, where the work spans retrieval over large document corpora, autonomous agents gathering live signals, and machine learning models whose output has to be explainable to people without an ML background.',
-    'M.Sc. Artificial Intelligence & Data Science, Université Paris Dauphine-PSL (2024 to 2026). B.Sc. Computer Engineering (IoT), Faculty of Sciences of Tunis.',
+    'Most recently I built regulatory intelligence, monitoring and forecasting systems serving several industries, where the work spanned retrieval over large document corpora, autonomous agents gathering live signals, and machine learning models whose output has to be explainable to people without an ML background.',
+    'M.Sc. Artificial Intelligence & Data Science, Université Paris Dauphine-PSL (2024 to 2026, degree awarded November 2026). B.Sc. Computer Engineering (IoT), Faculty of Sciences of Tunis.',
   ],
 
   languages: 'English: Fluent · French: Fluent',
@@ -34,12 +34,12 @@ const site = {
     {
       group: 'Generative AI & LLMs',
       items: ['LLMs', 'RAG', 'Agentic AI', 'Multi-Agent Systems', 'LangChain', 'LangGraph',
-              'MCP', 'LangSmith', 'Anthropic API', 'OpenAI API', 'LLM-as-a-Judge evaluation'],
+              'MCP', 'LangSmith', 'Anthropic API', 'OpenAI API', 'Prompt Engineering', 'LLM-as-a-Judge evaluation'],
     },
     {
       group: 'Machine Learning',
       items: ['Logistic Regression', 'Random Forest', 'Decision Trees', 'SVM',
-              'XGBoost', 'LightGBM', 'Feature Engineering', 'PCA', 'SHAP', 'scikit-learn'],
+              'XGBoost', 'LightGBM', 'NLP', 'Feature Engineering', 'PCA', 'SHAP', 'scikit-learn'],
     },
     {
       group: 'Deep Learning & Reinforcement Learning',
@@ -48,12 +48,12 @@ const site = {
     },
     {
       group: 'MLOps & Tooling',
-      items: ['Docker', 'Git', 'MLflow', 'Langfuse', 'Streamlit', 'REST APIs', 'Next.js', 'Prisma'],
+      items: ['FastAPI', 'REST APIs', 'Docker', 'Git', 'CI/CD', 'MLflow', 'Langfuse', 'Streamlit', 'Next.js', 'Prisma'],
     },
     {
       group: 'Cloud & Data',
       items: ['Vertex AI (GCP)', 'BigQuery ML', 'Cloud Run', 'Spark',
-              'PostgreSQL', 'Neo4j', 'FAISS', 'Qdrant'],
+              'PostgreSQL', 'Neo4j', 'FAISS', 'Qdrant', 'Pandas', 'NumPy'],
     },
     {
       group: 'Programming',
@@ -64,10 +64,10 @@ const site = {
   // Compact facts for the right rail. Everything here is already stated
   // elsewhere on the page; this keeps it on screen while a visitor scrolls.
   glance: [
-    { label: 'Education',    value: 'M.Sc. Artificial Intelligence & Data Science, Paris Dauphine-PSL (2024 to 2026)' },
+    { label: 'Education',    value: 'M.Sc. Artificial Intelligence & Data Science, Paris Dauphine-PSL (graduated Nov 2026)' },
     { label: 'Based in',     value: 'Paris, France. Open to relocation.' },
     { label: 'Languages',    value: 'English fluent · French fluent' },
-    { label: 'Now',          value: 'Regulatory intelligence, monitoring and forecasting across multiple industries' },
+    { label: 'Now',          value: 'Open to AI & ML Engineer roles in Paris or via relocation' },
   ],
 
   certifications: [
