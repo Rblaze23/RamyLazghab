@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/RamyLazghab/static/css/main.93d52057.css",
-    "main.js": "/RamyLazghab/static/js/main.bbe51c82.js",
+    "main.js": "/RamyLazghab/static/js/main.2c91d63d.js",
     "static/media/sportiq-landing.png": "/RamyLazghab/static/media/sportiq-landing.ce2297989b8dff6f861c.png",
     "static/media/finrisk-monitoring.png": "/RamyLazghab/static/media/finrisk-monitoring.6adc68a8a16eb3c251ce.png",
     "static/media/scene-work.jpg": "/RamyLazghab/static/media/scene-work.794acefa6b88db594056.jpg",
@@ -18,10 +18,10 @@
     "static/media/avatar-work.jpg": "/RamyLazghab/static/media/avatar-work.c0375eaaf209e7be8344.jpg",
     "index.html": "/RamyLazghab/index.html",
     "main.93d52057.css.map": "/RamyLazghab/static/css/main.93d52057.css.map",
-    "main.bbe51c82.js.map": "/RamyLazghab/static/js/main.bbe51c82.js.map"
+    "main.2c91d63d.js.map": "/RamyLazghab/static/js/main.2c91d63d.js.map"
   },
   "entrypoints": [
     "static/css/main.93d52057.css",
-    "static/js/main.bbe51c82.js"
+    "static/js/main.2c91d63d.js"
   ]
 }
