@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/RamyLazghab/static/css/main.93d52057.css",
-    "main.js": "/RamyLazghab/static/js/main.88de6857.js",
+    "main.css": "/RamyLazghab/static/css/main.f5a26a8c.css",
+    "main.js": "/RamyLazghab/static/js/main.82467ce9.js",
     "static/media/agentguard-debugging.png": "/RamyLazghab/static/media/agentguard-debugging.f91db2e3e81a06eced83.png",
     "static/media/agentguard-overview.png": "/RamyLazghab/static/media/agentguard-overview.9e2b42d498cd8499715c.png",
     "static/media/sportiq-landing.png": "/RamyLazghab/static/media/sportiq-landing.ce2297989b8dff6f861c.png",
@@ -19,11 +19,11 @@
     "static/media/finrisk-calibration.png": "/RamyLazghab/static/media/finrisk-calibration.4670545c2793c5aae404.png",
     "static/media/avatar-work.jpg": "/RamyLazghab/static/media/avatar-work.c0375eaaf209e7be8344.jpg",
     "index.html": "/RamyLazghab/index.html",
-    "main.93d52057.css.map": "/RamyLazghab/static/css/main.93d52057.css.map",
-    "main.88de6857.js.map": "/RamyLazghab/static/js/main.88de6857.js.map"
+    "main.f5a26a8c.css.map": "/RamyLazghab/static/css/main.f5a26a8c.css.map",
+    "main.82467ce9.js.map": "/RamyLazghab/static/js/main.82467ce9.js.map"
   },
   "entrypoints": [
-    "static/css/main.93d52057.css",
-    "static/js/main.88de6857.js"
+    "static/css/main.f5a26a8c.css",
+    "static/js/main.82467ce9.js"
   ]
 }
