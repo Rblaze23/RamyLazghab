@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/RamyLazghab/static/css/main.290d9f4b.css",
-    "main.js": "/RamyLazghab/static/js/main.6bcf1a08.js",
+    "main.js": "/RamyLazghab/static/js/main.2b3c4d18.js",
     "static/media/agentguard-debugging.png": "/RamyLazghab/static/media/agentguard-debugging.f91db2e3e81a06eced83.png",
     "static/media/agentguard-overview.png": "/RamyLazghab/static/media/agentguard-overview.9e2b42d498cd8499715c.png",
     "static/media/sportiq-landing.png": "/RamyLazghab/static/media/sportiq-landing.ce2297989b8dff6f861c.png",
@@ -20,10 +20,10 @@
     "static/media/avatar-work.jpg": "/RamyLazghab/static/media/avatar-work.c0375eaaf209e7be8344.jpg",
     "index.html": "/RamyLazghab/index.html",
     "main.290d9f4b.css.map": "/RamyLazghab/static/css/main.290d9f4b.css.map",
-    "main.6bcf1a08.js.map": "/RamyLazghab/static/js/main.6bcf1a08.js.map"
+    "main.2b3c4d18.js.map": "/RamyLazghab/static/js/main.2b3c4d18.js.map"
   },
   "entrypoints": [
     "static/css/main.290d9f4b.css",
-    "static/js/main.6bcf1a08.js"
+    "static/js/main.2b3c4d18.js"
   ]
 }
